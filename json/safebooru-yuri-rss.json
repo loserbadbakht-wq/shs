@@ -1,4 +1,364 @@
 {
-  "error": "Failed to fetch: Request failed with status code 503",
-  "timestamp": "2026-12-28T23:39:17.881Z"
+  "rss": {
+    "$": {
+      "version": "2.0"
+    },
+    "channel": {
+      "title": "Safebooru Yuri - RSS Feed",
+      "link": "https://github.com",
+      "description": "Latest yuri images from safebooru",
+      "item": [
+        {
+          "title": "",
+          "link": "https://x.com/hibioes/status/2137477863918219573",
+          "image": "https://safebooru.org/samples/4453/sample_0786c92149421b345011b58721ef0c35e172c7d0.jpg",
+          "description": "<b>Copyright:</b> genshin_impact<br/> <br/><b>Character(s):</b> columbina_(genshin_impact) sandrone_(genshin_impact)<br/> <br/><b>Tags:</b> 2girls alternate_costume black_hair blue_eyes brown_hair closed_eyes hair_ornament head_wings hibioes highres holding holding_pencil long_hair long_sidelocks multicolored_hair multiple_girls multiple_wings pencil purple_hair purple_streaks ribbon short_hair_with_long_locks sidelocks simple_background streaked_hair two-tone_hair very_long_hair white_background white_wings wing_hair_ornament wings yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/0786c92149421b345011b58721ef0c35e172c7d0.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2023/10/12/21/52/08/112494154_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_d1c9f50d952d935da0a7318c232d63930ca99c83.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha mahou_shoujo_lyrical_nanoha_a's<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres belt black_gloves black_ribbon black_thighhighs blonde_hair blue_sky blue_trim blush border brown_belt cape closed_mouth clouds cloudy_sky commentary_request dress duo fate_testarossa fate_testarossa_(lightning_form)_(2nd) fingerless_gloves fingernails gloves hair_ribbon highres locked_arms long_hair looking_at_another magic_circle magical_girl mahou_shoujo_lyrical_nanoha_the_movie_2nd_a's multiple_girls one_eye_closed open_mouth orange_hair ornate_border puffy_sleeves red_eyes ribbon short_twintails sidelocks skirt sky smile takamachi_nanoha takamachi_nanoha_(sacred_mode)_(2nd) thigh-highs twintails two-sided_cape two-sided_fabric very_long_hair violet_eyes white_dress white_ribbon white_skirt yula-w yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/d1c9f50d952d935da0a7318c232d63930ca99c83.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_1.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2015/02/02/01/40/01/48509317_p0.jpg",
+          "image": "https://safebooru.org/images/4453/4665148f85149461c95c021b7f4139c4222e9722.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha_strikers<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls :d ahoge bardiche_(assault_form)_(nanoha) bardiche_(nanoha) belt black_gloves black_ribbon black_thighhighs blonde_hair blue_eyes blue_sky blue_trim blush breasts buttons cape clouds commentary_request cowboy_shot cropped_jacket day double-breasted dress duo english_text fate_testarossa fate_testarossa_(impulse_form) fingerless_gloves gauntlets gloves grin hair_ribbon heart holding holding_staff jacket juliet_sleeves long_hair long_sleeves looking_at_another magical_girl multiple_girls open_mouth orange_hair outdoors puffy_sleeves raising_heart red_eyes ribbon sidelocks sky smile staff takamachi_nanoha takamachi_nanoha_(exceed_mode) thigh-highs tonkotsu_kurage twintails very_long_hair white_cape white_dress white_jacket white_ribbon yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/4665148f85149461c95c021b7f4139c4222e9722.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_2.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2025/01/04/22/45/38/125904118_p0.png",
+          "image": "https://safebooru.org/images/4453/e7dab5171b6b76a01dc8d67f68270ac56b836e68.png",
+          "description": "<b>Copyright:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls black_ribbon black_socks blonde_hair blue_shirt blue_sky blush bridge building canon_event closed_mouth clouds collared_shirt commentary_request cropped_jacket day dress duo eye_contact falling_petals fate_testarossa floating_hair hair_ribbon highres holding_hands jacket long_hair long_sleeves looking_at_another misaki_690 multiple_girls neck_ribbon orange_hair outdoors parted_lips petals profile railing red_eyes red_ribbon red_shoes ribbon sailor_collar scene_reference school_uniform seishou_elementary_school_uniform shirt shoes short_sleeves short_twintails shorts sidelocks sky smile socks standing takamachi_nanoha twintails very_long_hair violet_eyes white_dress white_jacket white_ribbon white_shorts white_socks wide_shot yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/e7dab5171b6b76a01dc8d67f68270ac56b836e68.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_3.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2023/06/01/23/54/20/108640478_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_81911969d6af6815a4cf7aa77be0bbd2e4e6e049.jpg",
+          "description": "<b>Copyright:</b> yuuki_yuuna_wa_yuusha_de_aru yuusha_de_aru<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls :d ^_^ absurdres aged_up alternate_hairstyle black_hair blue_sky blush brown_jacket closed_eyes clouds commentary_request day duo fur_collar gig99 gloves grin hair_ornament hair_scrunchie heads_together helmet highres holding holding_unworn_helmet hood hood_down hooded_jacket jacket long_hair motorcycle_helmet multiple_girls open_mouth outdoors ponytail red_hair red_helmet scrunchie short_hair sky smile tougou_mimori tree unworn_headwear unworn_helmet upper_body yuri yuuki_yuuna<br/> <br> <a href=\"https://safebooru.org/images/4453/81911969d6af6815a4cf7aa77be0bbd2e4e6e049.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_4.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/hn_sit_/status/2060194422474809498",
+          "image": "https://safebooru.org/images/4453/85ead547c8d5728e6b12192b86b8420a8d984d8a.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls alternate_costume bare_shoulders blonde_hair blush bow cheek-to-cheek chromatic_aberration closed_mouth commentary cowboy_shot dress duo fate_testarossa frilled_dress frilled_sleeves frills hair_ribbon heads_together heart heart_hands heart_hands_duo highres hn_sit lolita_fashion long_hair looking_at_viewer multiple_girls one_eye_closed orange_hair parted_lips puffy_sleeves red_eyes ribbon sidelocks simple_background smile sparkle takamachi_nanoha thigh-highs twintails untranslatable_commentary very_long_hair violet_eyes white_background white_dress white_ribbon white_thighhighs yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/85ead547c8d5728e6b12192b86b8420a8d984d8a.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_5.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2022/06/05/10/19/31/98838487_p0.png",
+          "image": "https://safebooru.org/images/4453/3b7192476454548ed106ddb60e268fc3366126ed.png",
+          "description": "<b>Copyright:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls ahoge blonde_hair blue_eyes blush cape child closed_eyes commentary_request fate_testarossa floating_hair gloves hair_between_eyes hair_ribbon holding holding_hands holding_weapon juxtaposition kerorokjy long_hair looking_at_another magical_girl multiple_girls multiple_views open_mouth orange_hair red_eyes ribbon short_twintails sidelocks simple_background takamachi_nanoha takamachi_nanoha_(original_mode) twintails upper_body upside-down v-shaped_eyebrows weapon white_background white_ribbon yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/3b7192476454548ed106ddb60e268fc3366126ed.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_6.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2021/09/03/14/42/47/92438475_p0.png",
+          "image": "https://safebooru.org/samples/4453/sample_7c462b3e55210d636d8bf6d16ff19ed0fb416c65.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres artist_name asymmetrical_gloves belt black_gloves black_ribbon black_thighhighs blonde_hair blush box breasts buttons cape city_lights closed_mouth clouds coat commentary_request cropped_jacket dated double-breasted dress duo fate_testarossa fate_testarossa_(impulse_form) fingerless_gloves floating_hair full_moon gauntlets gloves hair_ribbon highres holding holding_box jacket jewelry juliet_sleeves leoheart long_hair long_sleeves looking_at_another low_ponytail magical_girl mahou_senki_lyrical_nanoha_force marriage_proposal miniskirt mismatched_gloves moon multiple_girls night orange_hair outdoors own_hands_together parted_lips ponytail profile puffy_sleeves red_belt red_eyes ribbon ring ring_box side_ponytail sidelocks single_gauntlet skirt sky smile star_(sky) starry_sky takamachi_nanoha takamachi_nanoha_(exceed_mode) tears thigh-highs very_long_hair violet_eyes white_cape white_dress white_jacket white_ribbon yuri zettai_ryouiki<br/> <br> <a href=\"https://safebooru.org/images/4453/7c462b3e55210d636d8bf6d16ff19ed0fb416c65.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_7.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2010/11/16/21/20/31/14609665_p0.jpg",
+          "image": "https://safebooru.org/images/4453/9566108d3ae533a15b1ae6f8199011807aab7d5a.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls blonde_hair closed_eyes closed_mouth commentary_request duo face-to-face fate_testarossa floating_hair forehead-to-forehead from_side gradient_background heads_together letterboxed long_hair long_sleeves looking_at_another multiple_girls neck_ribbon orange_hair profile red_eyes red_ribbon ribbon sailor_collar school_uniform sidelocks simple_background skirt smile takamachi_nanoha takamachiya twintails upper_body very_long_hair yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/9566108d3ae533a15b1ae6f8199011807aab7d5a.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_8.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2013/03/15/00/05/30/34248296_p0.jpg",
+          "image": "https://safebooru.org/images/4453/cc3ac206be70c6402106eb65f5e465baa3073f19.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls arm_up bare_shoulders blonde_hair blush bow brown_hair character_name closed_eyes commentary_request dated duo english_text fate_testarossa flower from_side hair_bow happy_birthday hug leaning_on_person long_hair low-tied_long_hair multiple_girls open_mouth profile reaching sidelocks sitting sleeveless smile sorato_(astllatte) takamachi_nanoha thigh-highs very_long_hair white_background yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/cc3ac206be70c6402106eb65f5e465baa3073f19.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_9.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2018/08/17/12/25/33/70242193_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_48f6ed3161d3e7c53f0a670ba6be6622a40e9a82.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres alternate_costume animal_print back-to-back bamboo black_kimono blonde_hair blue_sky blush border chalkboard_sign closed_mouth clouds collarbone commentary_request day duo fate_testarossa fish_print floral_print flower full_body goldfish_print hair_flower hair_ornament highres japanese_clothes kimono long_hair long_sleeves looking_at_another multiple_girls noren obi open_mouth orange_hair outdoors outline own_hands_together power_lines rakuichi red_eyes sandals sash seal_impression sidelocks sky smile standing tabi takamachi_nanoha tanabata tanzaku twintails violet_eyes white_border white_kimono white_outline wide_sleeves yukata yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/48f6ed3161d3e7c53f0a670ba6be6622a40e9a82.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_10.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/07/19/07/31/05/147367473_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_38bc9e28c899761694cbe3267dae36d20bb330db.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres ao_(aymr6215) blonde_hair blue_necktie blush closed_eyes closed_mouth collared_shirt commentary_request cropped_torso duo exceeds_uniform fate_testarossa hair_between_eyes halftone hand_on_another's_arm highres holding holding_paper jacket long_hair long_sleeves mahou_shoujo_lyrical_nanoha_exceeds:_gun_blaze_vengeance multiple_girls necktie open_clothes open_jacket open_mouth paper purple_necktie red_eyes red_hair shirt side_ponytail sidelocks simple_background smile takamachi_nanoha tie_clip very_long_hair white_shirt yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/38bc9e28c899761694cbe3267dae36d20bb330db.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_11.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Shiyoi296633/status/2068218341362458920",
+          "image": "https://safebooru.org/samples/4453/sample_b9143eeeb359e2fe9b9d818f5e57c8af40d2122a.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls ? bag black_ribbon blonde_hair blush bouquet brown_skirt closed_mouth clover commentary_request duo falling_petals fate_testarossa flower four-leaf_clover from_side full_body hair_ribbon half_updo highres holding holding_bouquet holding_clover jacket loafers long_hair long_sleeves looking_at_another low_ponytail mary_janes multiple_girls petals pink_flower ponytail profile red_bag red_eyes red_hair ribbon sailor_collar shirt shiyoi shoes shorts sidelocks simple_background sitting skirt socks speech_bubble spoken_blush spoken_question_mark standing takamachi_nanoha very_long_hair violet_eyes white_background white_jacket white_shirt white_socks yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/b9143eeeb359e2fe9b9d818f5e57c8af40d2122a.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_12.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://bsky.app/profile/did:plc:jcfvrbjvul6zxmhokxssml5q/post/3lddryq4rcc2a",
+          "image": "https://safebooru.org/samples/4453/sample_3fe02c632c8472d6991c13e0ec4db670b52430e2.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha mahou_shoujo_lyrical_nanoha_a's<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls black_ribbon blonde_hair blue_sky blush child closed_eyes closed_mouth clouds commentary_request dated day dress duo facing_another falling_petals fate_testarossa floating_hair forehead-to-forehead from_side fth-0529_(malty) hair_ribbon heads_together holding_hands horizon jacket long_dress long_hair long_sleeves multiple_girls ocean orange_hair outdoors petals pink_petals profile railing red_ribbon ribbon school_uniform seishou_elementary_school_uniform short_twintails sidelocks signature sky smile standing takamachi_nanoha twintails very_long_hair watermark white_dress white_jacket white_ribbon yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/3fe02c632c8472d6991c13e0ec4db670b52430e2.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_13.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Carina_Campane/status/1536665468723167232",
+          "image": "https://safebooru.org/samples/4453/sample_d086b7adcab7551e3832bea959acd0eaded39930.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres animal_ears apron artist_name blue_eyes blue_hair bow braid braided_hair_rings breasts brown_dress cat_ears cat_tail christine_ketoura commission commissioner_name commissioner_upload couch curtains dress frilled_apron frills gloves hair_rings hand_on_another's_face heart_cushion highres indoors iris_mysteria! large_breasts long_sidelocks maid_headdress multiple_girls natsuoto_rito olivie_cromwright open_mouth pink_bow pink_hair raised_inner_eyebrows short_twintails sidelocks sitting small_breasts tail thank_you thigh-highs twintails violet_eyes waist_bow white_apron white_gloves white_thighhighs window yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/d086b7adcab7551e3832bea959acd0eaded39930.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_14.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/07/08/00/23/43/146944807_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_cb7a52b92fa2741ae9994d4051c456f0fbcbf595.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres artist_name blonde_hair chinese_commentary closed_mouth commentary_request duo fate_testarossa gem hair_ribbon highres long_hair looking_at_another magical_girl matsuo_ringo multiple_girls orange_hair portrait red_eyes red_gem ribbon rotational_symmetry sidelocks smile takamachi_nanoha upside-down violet_eyes white_ribbon yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/cb7a52b92fa2741ae9994d4051c456f0fbcbf595.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_15.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2017/09/04/23/27/08/64793424_p0.png",
+          "image": "https://safebooru.org/samples/4453/sample_1aba0f0c261842c7ef6753df1526963d8701a55b.jpg",
+          "description": "<b>Copyright:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls black_ribbon black_shirt blonde_hair blue_eyes blue_sky blurry blurry_background blurry_foreground border building buttons canon_event child clouds collared_shirt commentary_request cowboy_shot crying crying_with_eyes_open day dress duo eye_contact fate_testarossa fingernails floating_hair hair_ribbon hug jacket long_hair long_sleeves looking_at_another multiple_girls orange_hair outdoors outside_border parted_lips railing red_eyes ribbon sailor_collar scene_reference school_uniform seishou_elementary_school_uniform shirt short_sleeves short_twintails shorts sidelocks sky skyscraper sumith takamachi_nanoha tears tree twintails very_long_hair white_border white_dress white_jacket white_ribbon white_sailor_collar white_shorts yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/1aba0f0c261842c7ef6753df1526963d8701a55b.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_16.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/24/23/44/52/153655940_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_aa5acc77ac4197b1d0ef69b41a0398ffac5cd7ce.jpg",
+          "description": "<b>Copyright:</b> mahou_shoujo_madoka_magica mahou_shoujo_madoka_magica_(anime)<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls antler_ribbon black_cloak blue_dress blue_eyes blue_gem blue_hair blush christmas cloak commentary_request dress forehead_jewel fur-trimmed_cloak fur_trim gem hair_ornament hat highres hood hood_up looking_at_viewer magical_girl mahou_shoujo_madoka_magica_magia_exedra miki_sayaka miki_sayaka_(buon_natale_grazioso) multiple_girls musical_note musical_note_hair_ornament official_alternate_costume one_eye_closed purigetsu red_eyes red_gem red_hair sakura_kyoko sakura_kyoko_(yuletide_gift) santa_hat smile soul_gem_(madoka_magica) yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/aa5acc77ac4197b1d0ef69b41a0398ffac5cd7ce.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_17.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/mastrocecchi/status/1739008950794592469",
+          "image": "https://safebooru.org/samples/4453/sample_bc1f608710fd820349f59117677d199d3b8031cf.jpg",
+          "description": "<b>Copyright:</b> avatar_legends the_legend_of_korra<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 3girls 4boys absurdres arm_around_neck arrow_(symbol) arrow_tattoo asami_sato bald black_hair blue_eyes blush bob_cut bolin carrying closed_eyes commentary dark-skinned_female dark_skin english_commentary eyeshadow facial_hair goatee green_eyes hair_curl high_five highres hugging_animal ikki_(legend_of_korra) kiss kissing_cheek korra lipstick makeup mako_(avatar) mastrocecchi meelo_(legend_of_korra) multiple_boys multiple_girls naga_(avatar) one_eye_closed orange_eyes polar_bear_dog purple_eyeshadow red_lips short_hair shoulder_carry spiky_hair tattoo tenzin_(legend_of_korra) yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/bc1f608710fd820349f59117677d199d3b8031cf.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_18.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/wendy_1201_0v0/status/2110370044832014406",
+          "image": "https://safebooru.org/samples/4453/sample_ad9861704c9f3abd30635839b44a664c9cb76be6.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls border bow braid braided_ponytail bulletproof_vest close-up commentary covered_mouth duo eye_contact face-to-face fingerless_gloves from_side gloves hair_bow hair_ornament hair_over_shoulder hairclip highres implied_kiss kanna_(love-bullet) koharu_(love-bullet) long_hair looking_at_another love-bullet missing_headwear monochrome multicolored_hair multiple_girls red_background red_border red_eyes short_hair short_twintails spot_color streaked_hair turtleneck twintails wendy_1201_0v0 yuri zipper<br/> <br> <a href=\"https://safebooru.org/images/4453/ad9861704c9f3abd30635839b44a664c9cb76be6.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_19.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/29/08/59/48/153861955_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_2e09b979f72ea601787c6368c9fd3986a9a967a5.jpg",
+          "description": "<b>Copyright:</b> honkai_(series) honkai_impact_3rd<br/> <br/><b>Character(s):</b> vita_(honkai_impact)<br/> <br/><b>Tags:</b> 2girls absurdres ahoge armlet bodysuit bright_pupils commentary_request earrings gloves green_hair grey_hair hair_between_eyes hair_ornament highres hoop_earrings interlocked_fingers jewelry korean_commentary looking_at_viewer medium_hair multiple_girls official_alternate_costume pink_eyes selfcest selfcest_without_self seodam300 smile toga vita_(lone_planetfarer)_(honkai_impact) vita_(salt_snow)_(honkai_impact) yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/2e09b979f72ea601787c6368c9fd3986a9a967a5.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_20.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://vita-divata.tumblr.com/post/747587122708594688",
+          "image": "https://safebooru.org/samples/4453/sample_86fdfb0843e4f0f9ce935dd36a1392a520d66576.jpg",
+          "description": "<b>Copyright:</b> avatar_legends the_legend_of_korra<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 3girls arms_behind_back asami_sato black_hair bob_cut brown_hair closed_eyes commentary detached_sleeves english_commentary highres kiss korra kuvira_(legend_of_korra) long_hair mole mole_under_eye multiple_girls ponytail seal_(animal) serious shirt short_hair sleeveless sleeveless_shirt unamused vita-divata white_background yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/86fdfb0843e4f0f9ce935dd36a1392a520d66576.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_21.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://www.kadokawa.co.jp/product/322609000430/",
+          "image": "https://safebooru.org/samples/4453/sample_b591079a8bb32257c96d69d75938c54864b0b6f6.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls black_hair blue_hair blurry blurry_background blush closed_eyes commentary_request cup disposable_cup drink eating facing_another food food_on_face frilled_kimono frilled_sleeves frills gakuen_no_ohimesama-kei_joshi_ga_oujisama-kei_joshi_o_kouryaku_shiyou_to_suru_hanashi gradient_hair hachiouji_iori hair_ornament hanasaki_himena hand_on_another's_cheek hand_on_another's_face hands_up highres holding holding_cup holding_drink holding_food japanese_clothes kimono kudo_eru long_sleeves multicolored_hair multiple_girls novel_illustration obi official_art open_mouth parted_bangs parted_hair pink_eyes pink_hair pink_kimono sash second-party_source sideways_mouth translation_request upper_body white_kimono wolf_cut yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/b591079a8bb32257c96d69d75938c54864b0b6f6.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_22.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/29/05/10/55/153857962_p9.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_0882a4437407dbffb4ec1374011e79525dda4acb.jpg",
+          "description": "<b>Copyright:</b> touhou<br/> <br/><b>Character(s):</b> doremy_sweet komeiji_satori<br/> <br/><b>Tags:</b> 2girls blue_hair closed_eyes commentary english_commentary frilled_hairband frills hairband hat looking_at_another multiple_girls nightcap niwaniwapii purple_hair red_hat short_hair yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/0882a4437407dbffb4ec1374011e79525dda4acb.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_23.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/niwaniwapiii/status/2137339315349016650",
+          "image": "https://safebooru.org/images/4453/d396f03807357434447cb92345528c8192c5e363.jpg",
+          "description": "<b>Copyright:</b> touhou<br/> <br/><b>Character(s):</b> shameimaru_aya<br/> <br/><b>Tags:</b> 2girls baby_animal bird bird_girl black_hair blonde_hair chibi chick closed_eyes leaning_on_person multiple_girls niwaniwapii niwatari_kutaka open_mouth sleeping sleepy snoring yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/d396f03807357434447cb92345528c8192c5e363.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_24.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/8_star_kohaku/status/2137386304115482890",
+          "image": "https://safebooru.org/samples/4453/sample_93c1e07c5aa38443820bd2608b2f5d4a08fa748d.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls black_hair bloom blue_eyes blue_hair blue_necktie blurry blurry_background blush bow breasts closed_eyes collared_shirt commentary_request face-to-face facing_another floating_hair frilled_skirt frilled_sleeves frills gakuen_no_ohimesama-kei_joshi_ga_oujisama-kei_joshi_o_kouryaku_shiyou_to_suru_hanashi gradient_hair grey_bow grey_skirt hachiouji_iori hair_between_eyes hair_bow hanasaki_himena hands_on_another's_back hands_on_another's_chest hands_on_another's_head highres kudo_eru long_hair looking_at_another medium_hair multicolored_hair multiple_girls multiple_hair_bows multiple_views necktie novel_illustration official_art open_mouth pink_eyes pink_hair pink_sweater_vest school_uniform scrunchie second-party_source shirt shirt_tucked_in short_sleeves sideways_mouth skirt sleeves_rolled_up small_breasts smile sweater_vest translation_request two_side_up white_shirt wolf_cut wrist_scrunchie yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/93c1e07c5aa38443820bd2608b2f5d4a08fa748d.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_25.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/mimasa71/status/2137632326649856392",
+          "image": "https://safebooru.org/samples/4453/sample_98dada81cb650754609778eb27441100a6373e6b.jpg",
+          "description": "<b>Copyright:</b> project_sekai<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls asahina_mafuyu black_cardigan black_pantyhose blue_eyes cardigan empty_eyes grey_shirt grey_skirt hair_between_eyes hand_in_another's_hair hand_on_own_stomach highres lap_pillow light_blush long_hair long_sleeves looking_at_another looking_down looking_up lying mimasa71 miyamasuzaka_girls'_academy_school_uniform multiple_girls neckerchief on_back open_cardigan open_clothes pantyhose pleated_skirt purple_hair red_neckerchief sailor_collar school_uniform shared_speech_bubble shirt skirt sleeves_past_wrists speech_bubble thought_bubble very_long_hair violet_eyes white_background white_hair white_sailor_collar yoisaki_kanade yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/98dada81cb650754609778eb27441100a6373e6b.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_26.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Cheritz_DL/status/2137428341191856562",
+          "image": "https://safebooru.org/images/4453/46821963b0281c59844b06072c7715ec0a809da2.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls brown_eyes brown_hair cheritz couple duo faceless faceless_female full_body highres holding kang_jaehee long_hair multiple_girls official_art protagonist_(susanghan_messenger) short_hair smile susanghan_messenger yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/46821963b0281c59844b06072c7715ec0a809da2.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_27.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://characterhub.com/profile/ShienaScarlet?tab=posts",
+          "image": "https://safebooru.org/samples/4453/sample_1ef7ee756b290166c037ef6d54f2b1a38af9433a.jpg",
+          "description": "<b>Copyright:</b> original touhou touhou_lostword<br/> <br/><b>Character(s):</b> remilia_scarlet<br/> <br/><b>Tags:</b> 2girls absurdly_long_hair arms_around_neck bat_wings black_dress black_pants black_suit blue_hair blush border borrowed_character bow brown_hair chibi closed_eyes closed_mouth commission couple cuddling dress dress_shirt duo fang gem hair_between_eyes hanzya0 highres holding holding_another's_waist holding_waist hug long_hair multiple_girls oc_x_canon open_mouth pants red_bow red_gem red_hair red_ribbon remilia_scarlet_(tiny_devil_mistress) ribbon shiena_(shiena_scarlet) shiena_scarlet shirt short_hair suit transparent_background very_long_hair white_border wings yuri zun_hat<br/> <br> <a href=\"https://safebooru.org/images/4453/1ef7ee756b290166c037ef6d54f2b1a38af9433a.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_28.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/you_hua49977/status/2126921131131392217",
+          "image": "https://safebooru.org/samples/4453/sample_94951ff9475b95c080543f1c21bad8e2e9fe576e.jpg",
+          "description": "<b>Copyright:</b> honkai_(series) honkai_gakuen<br/> <br/><b>Character(s):</b> kiana_kaslana<br/> <br/><b>Tags:</b> 2girls absurdres ahoge breasts couple english_text highres houraiji_kyuushou long_hair multicolored_hair multiple_girls open_mouth purple_hair smile speech_bubble violet_eyes white_hair you_hua49977 yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/94951ff9475b95c080543f1c21bad8e2e9fe576e.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_29.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/WheLooloong/status/2137562725366771856",
+          "image": "https://safebooru.org/samples/4453/sample_511d259e69912fdd2afbf2b492c94533acfb90d8.jpg",
+          "description": "<b>Copyright:</b> bang_dream! bang_dream!_it's_mygo!!!!!<br/> <br/><b>Character(s):</b> misumi_uika togawa_sakiko<br/> <br/><b>Tags:</b> 2girls black_hat black_ribbon blonde_hair blue_hair closed_eyes closed_mouth commentary_request cropped_torso earphones hair_ribbon hat korean_commentary long_hair medium_hair multiple_girls peaked_cap ribbon shared_earphones simple_background smile twitter_username upper_body violet_eyes wheloo3rd white_background yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/511d259e69912fdd2afbf2b492c94533acfb90d8.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_30.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/28/19/00/32/153835332_p0.png",
+          "image": "https://safebooru.org/samples/4453/sample_2dd6b11e566e875fdd9d6d00845fdfcc336152a5.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls arms_on_table black_gloves black_hat black_vest blue_eyes brown_hair cleavage_cutout clothing_cutout commentary_request fedora firtho_(silver_palace) gloves grin hair_over_one_eye hat highres long_hair long_sleeves multiple_girls munin_(silver_palace) purple_hair shirt short_hair silver_palace smile speech_bubble table very_long_hair vest wagariro white_gloves white_shirt yellow_eyes yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/2dd6b11e566e875fdd9d6d00845fdfcc336152a5.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_31.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/KerimKa31328031/status/2137571048149389325",
+          "image": "https://safebooru.org/samples/4453/sample_b76f45c51b03e409afdca41ef1defec282241121.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 3girls ashley_(cinderella)_(silver_palace) ashley_(silver_palace) bare_shoulders black_gloves black_hat black_pantyhose black_shorts black_vest blonde_hair blue_eyes blue_hair blush burnt_clothes cape closed_mouth comedic_sweatdrop commentary_request cowboy_shot crown deformed dress dual_persona fedora fiery_hair from_side gloves grey_hair hair_between_eyes hat highres hood hooded_cape hug kerimka31328031 korean_commentary long_hair long_sidelocks long_sleeves love_triangle multiple_girls munin_(silver_palace) pantyhose shirt shorts sidelocks silver_palace simple_background sleeveless sleeveless_dress smile standing touko_35 very_long_hair vest violet_eyes white_background white_dress white_gloves white_shirt yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/b76f45c51b03e409afdca41ef1defec282241121.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_32.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/BVSOOK/status/2137605114945020340",
+          "image": "https://safebooru.org/images/4453/8a7d0b4c26349423d5c45092b972ab1227515b1d.jpg",
+          "description": "<b>Copyright:</b> touhou touhou_(pc-98)<br/> <br/><b>Character(s):</b> hakurei_reimu<br/> <br/><b>Tags:</b> 2girls blush bow closed_eyes closed_mouth commentary_request hair_tubes hakurei_reimu_(pc-98) japanese_clothes kataginu kimono leaning_on_person long_hair long_sleeves meira_(touhou) multiple_girls ponytail purple_hair red_vest sleeping sleeping_on_person soooooook2 vest violet_eyes white_kimono yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/8a7d0b4c26349423d5c45092b972ab1227515b1d.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_33.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/AmeYummy_/status/2137524036611829875",
+          "image": "https://safebooru.org/images/4453/d315a1be8fbb15a4cbb31c3167b9c6f2bac311ce.jpg",
+          "description": "<b>Copyright:</b> pokemon pokemon_legends:_z-a<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls ameyummy apron artist_name blush braid braided_ponytail dark-skinned_female dark_skin dress eye_contact gloves grey_hair hand_on_another's_face heart highres interracial jacinthe_(pokemon) jewelry lebanne_(pokemon) long_hair looking_at_another maid maid_apron maid_headdress multiple_girls open_mouth purple_hair ring simple_background smile very_long_hair violet_eyes white_background yellow_eyes yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/d315a1be8fbb15a4cbb31c3167b9c6f2bac311ce.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_34.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://www.rednote.com/discovery/item/6b307736000000002a00642b?xsec_token=ABq9bosGUgZ0yqnJUZMZc7SKTP38ELLaAlDDWV6MD1pKc=",
+          "image": "https://safebooru.org/samples/4453/sample_4b16e44be8d182dde745d24e4a45ade6055d219b.jpg",
+          "description": "<b>Copyright:</b> touhou<br/> <br/><b>Character(s):</b> fujiwara_no_mokou houraisan_kaguya<br/> <br/><b>Tags:</b> 2girls alulue1 black_hair border bow chinese_commentary commentary_request dark_background duo frilled_shirt_collar frilled_sleeves frills front-to-back full_moon hair_bow hand_on_another's_cheek hand_on_another's_face highres holding holding_smoking_pipe long_sleeves looking_at_another monochrome moon multiple_girls ponytail profile red_eyes shirt sitting smile smoking_pipe spot_color white_border white_hair wide_sleeves yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/4b16e44be8d182dde745d24e4a45ade6055d219b.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_35.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/MICLO0065947470/status/2120805169122410579",
+          "image": "https://safebooru.org/samples/4453/sample_24dbb528d7403a1263912291fc2543e14df74bf7.jpg",
+          "description": "<b>Copyright:</b> atelier_(series)<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls arms_around_neck atelier_arland_(series) atelier_meruru bare_shoulders belt black_gloves blue_bow blue_eyes blue_shirt blue_sleeves blush bow brown_belt brown_hair capelet commentary_request cowboy_shot crossed_belts detached_hood detached_sleeves frilled_headwear frilled_skirt frills gem gloves gold_hair_tie gold_trim gradient_clothes gradient_skirt grey_hair hand_on_another's_back high_ponytail highres holding holding_polearm holding_weapon hug long_hair looking_at_viewer miclo0065947470 mimi_houllier_von_schwarzlang multiple_girls parted_lips pink_eyes pink_skirt polearm ponytail red_capelet red_gem shirt sidelocks simple_background skirt smile totooria_helmold two-tone_skirt weapon white_background white_skirt yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/24dbb528d7403a1263912291fc2543e14df74bf7.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_36.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/neruyuribear/status/2137239536921186744",
+          "image": "https://safebooru.org/images/4453/b0d11607a005abbfed7836db711644ff04c48b4a.jpg",
+          "description": "<b>Copyright:</b> watashi_ga_koibito_ni_nareru_wake_naijan_murimuri!<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> ... 3girls amaori_renako ashigaya_high_school_uniform black_hair black_jacket blush bow bowtie brown_hair closed_eyes collared_shirt flustered grey_skirt hair_ornament highres holding_another's_arm jacket koto_satsuki long_hair multiple_girls neck_ribbon neruyuribear open_mouth pink_hair red_bow red_bowtie red_eyes red_ribbon ribbon school_uniform sena_ajisai shirt short_hair sitting sitting_on_lap sitting_on_person skirt smile speech_bubble surprised sweat sweatdrop translation_request white_shirt x_hair_ornament yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/b0d11607a005abbfed7836db711644ff04c48b4a.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_37.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Seodam300/status/2137583381454246280",
+          "image": "https://safebooru.org/samples/4453/sample_762a8c86bbf9ea43648f550f5f7a50938c8f0436.jpg",
+          "description": "<b>Copyright:</b> honkai_(series) honkai_impact_3rd<br/> <br/><b>Character(s):</b> vita_(honkai_impact)<br/> <br/><b>Tags:</b> 2girls absurdres ahoge armlet bodysuit bright_pupils commentary earrings gloves green_hair grey_hair hair_between_eyes hair_ornament highres hoop_earrings interlocked_fingers jewelry looking_at_viewer medium_hair multiple_girls official_alternate_costume pink_eyes selfcest selfcest_without_self seodam300 smile toga untranslatable_commentary vita_(lone_planetfarer)_(honkai_impact) vita_(salt_snow)_(honkai_impact) yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/762a8c86bbf9ea43648f550f5f7a50938c8f0436.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_38.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/MICLO0065947470/status/2135763735562371393",
+          "image": "https://safebooru.org/samples/4453/sample_562a738e70c703b9c21d7efbea820362a08ddc22.jpg",
+          "description": "<b>Copyright:</b> atelier_(series)<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls arm_support atelier_arland_(series) atelier_lulua back_bow bare_shoulders belt black_boots black_thighhighs blue_gloves blush boots bow brown_belt brown_hair cape closed_eyes detached_collar elbow_gloves english_text fingerless_gloves frilled_skirt frills full_body gem gloves gradient_hair grey_hair hand_on_another's_shoulder happy head_on_another's_shoulder high_ponytail highres jewelry knee_blush knees_together_feet_apart large_bow light_particles long_hair looking_at_another looking_to_the_side miclo0065947470 mimi_houllier_von_schwarzlang miniskirt multicolored_hair multiple_girls necklace own_hands_together ponytail red_cape red_gem shawl shirt sidelocks simple_background sitting skirt sleeveless sleeveless_shirt smile strapless strapless_shirt striped_clothes striped_thighhighs thigh-highs totooria_helmold vambraces vertical-striped_clothes vertical-striped_thighhighs violet_eyes white_skirt yellow_shawl yellow_trim yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/562a738e70c703b9c21d7efbea820362a08ddc22.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_39.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/_enoughi_/status/2137238558918521070",
+          "image": "https://safebooru.org/samples/4453/sample_39d09d09a4407f50f65618de5bc98627fb4b2349.jpg",
+          "description": "<b>Copyright:</b> mahou_shoujo_no_majo_saiban<br/> <br/><b>Character(s):</b> hikami_meruru housho_margo<br/> <br/><b>Tags:</b> black_gloves black_hair butterfly_hair_ornament commentary_request enouchi_ai frilled_sleeves frills gloves hair_ornament hat highres holding_hands magical_girl multicolored_hair purple_hair short_hair top_hat violet_eyes white_background wide_sleeves yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/39d09d09a4407f50f65618de5bc98627fb4b2349.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_40.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/_enoughi_/status/2137238558918521070",
+          "image": "https://safebooru.org/samples/4453/sample_564471f29795dd8ef07c7a090b45ea829054d00a.jpg",
+          "description": "<b>Copyright:</b> mahou_shoujo_no_majo_saiban<br/> <br/><b>Character(s):</b> hikami_meruru housho_margo<br/> <br/><b>Tags:</b> black_background blonde_hair buttons commentary_request cross cross_earrings dress earrings enouchi_ai grey_eyes hair_ornament hand_grab highres jewelry long_hair magical_girl open_mouth smile veil white_dress white_veil x_hair_ornament yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/564471f29795dd8ef07c7a090b45ea829054d00a.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_41.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Awnnxe/status/2137539722381824161",
+          "image": "https://safebooru.org/images/4453/ee0620b63dfcf53e6d107d5fa5b766ed425b67d5.png",
+          "description": "<b>Copyright:</b> chainsaw_man<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls awnnxe bare_arms bare_shoulders belt black_tank_top cigarette cigarette_kiss closed_eyes coat commentary_request eyepatch hand_in_pocket holding holding_cigarette leaning_forward makima_(chainsaw_man) multiple_girls necktie quanxi_(chainsaw_man) shirt tank_top white_shirt yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/ee0620b63dfcf53e6d107d5fa5b766ed425b67d5.png\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_42.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/ikatentabetai/status/2137457611901644907",
+          "image": "https://safebooru.org/samples/4453/sample_97f2ac85305fcce6562ab1002ee87d4d5efb2f76.jpg",
+          "description": "<b>Copyright:</b> honkai_(series) honkai_impact_3rd<br/> <br/><b>Character(s):</b> songque thelema_nutriscu<br/> <br/><b>Tags:</b> 2girls blonde_hair bow chibi chibi_inset choker commentary_request double_bun green_eyes hair_between_eyes hair_bun hair_intakes highres ikatentabetai jacket korean_commentary long_hair looking_at_another midriff multiple_girls open_clothes open_jacket parted_lips pince-nez short_shorts shorts smile songque_(astralop) tassel thelema_nutriscu_(mad_pleasure:_shadowbringer) violet_eyes white_background white_hair yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/97f2ac85305fcce6562ab1002ee87d4d5efb2f76.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_43.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/ikatentabetai/status/2137457908602544261",
+          "image": "https://safebooru.org/images/4453/2834fb563b057c246b6de2e5b5c1d633e44db576.jpg",
+          "description": "<b>Copyright:</b> honkai_(series) honkai_impact_3rd<br/> <br/><b>Character(s):</b> kiana_kaslana raiden_mei<br/> <br/><b>Tags:</b> 2girls ahoge blue_eyes breasts closed_mouth commentary_request couple highres ikatentabetai korean_commentary long_hair looking_at_another multiple_girls open_mouth purple_hair simple_background violet_eyes white_hair yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/2834fb563b057c246b6de2e5b5c1d633e44db576.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_44.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://bsky.app/profile/did:plc:3wlgrmxneroj5ke25ontvbzn/post/3n5p55jeqw227",
+          "image": "https://safebooru.org/images/4453/de314e8a3e5c64a66822227d06642f1e272d4915.jpg",
+          "description": "<b>Copyright:</b> umamusume<br/> <br/><b>Character(s):</b> nishino_flower_(umamusume) seiun_sky_(umamusume)<br/> <br/><b>Tags:</b> 2girls animal_ears black_shirt blue_eyes blue_overalls brown_hair cardigan closed_mouth commentary dlanon ear_covers english_commentary flower flower_hairclip grey_hair hair_ornament heart holding holding_leash horse_ears horse_girl horse_tail indian_style leash medium_hair multiple_girls nishino_flower_(casual)_(umamusume) outdoors overalls pink_cardigan seiun_sky_(casual)_(umamusume) seiza shirt short_hair simple_background single_ear_cover sitting smile socks tail violet_eyes white_socks x_hair_ornament yellow_flower yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/de314e8a3e5c64a66822227d06642f1e272d4915.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_45.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/penesilp/status/2137518557353435556",
+          "image": "https://safebooru.org/samples/4453/sample_9f55be5c92c0df4a046363407611feef5c92b75e.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls ahoge ashley_(night_of_enchantment)_(silver_palace) ashley_(silver_palace) bandaged_hand bandages black_gloves black_hat black_ribbon black_shorts black_vest blue_eyes blue_hair brown_pantyhose closed_eyes closed_mouth commentary_request cowboy_shot crossed_bangs fedora gloves grabbing_another's_hand grey_hair hat highres korean_commentary long_hair long_sidelocks long_sleeves looking_at_another multiple_girls munin_(silver_palace) neck_ribbon official_alternate_costume open_mouth outdoors pantyhose penesilp ribbon shirt shorts sidelocks silver_palace sky smile standing turning_head very_long_hair vest white_gloves white_shirt yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/9f55be5c92c0df4a046363407611feef5c92b75e.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_46.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/beeeeesong_good/status/2135758569148739631",
+          "image": "https://safebooru.org/samples/4453/sample_9950e5ad2d827507759c64fd92069aa8ff5c1ce1.jpg",
+          "description": "<b>Copyright:</b> arknights arknights:_endfield<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls animal_ears arcane_(arknights) baesong bird_ears bird_girl black_hair black_shirt blue_eyes border braid brown_eyes chen_qianyu_(arknights) commentary_request dragon_girl dragon_horns duo eastern_dragon_horns eye_contact facial_mark fidgeting forehead_mark gradient_hair grey_hair hair_flaps half_up_braid head_wings heart highres horns index_fingers_together korean_commentary long_hair looking_at_another looking_at_viewer multicolored_hair multiple_girls outside_border parted_bangs ponytail portrait shirt twintails white_border white_shirt wings yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/9950e5ad2d827507759c64fd92069aa8ff5c1ce1.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_47.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/beeeeesong_good/status/2136114882009587774",
+          "image": "https://safebooru.org/samples/4453/sample_92f78e3920e4b0a652a2cd9bc1eb913df558ac09.jpg",
+          "description": "<b>Copyright:</b> gundam gundam_suisei_no_majo<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls :d ahoge asticassia_school_uniform baesong black_hairband breasts commentary_request duo flipped_bangs green_eyes green_jacket grey_eyes hair_between_eyes hairband heart heart_hands heart_hands_duo highres jacket korean_commentary korean_text long_hair looking_at_viewer low_ponytail medium_breasts miorine_rembran multiple_girls ponytail red_hair school_uniform shoulder_boards smile suletta_mercury teeth thick_eyebrows translation_request upper_body upper_teeth_only white_hair white_jacket yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/92f78e3920e4b0a652a2cd9bc1eb913df558ac09.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_48.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/grotesqqque/status/2137488744588489183",
+          "image": "https://safebooru.org/samples/4453/sample_a4b3ac307fa2a941e543cee1101f282376f55b39.jpg",
+          "description": "<b>Copyright:</b> Can not guees<br/> <br/><b>Character(s):</b> Can not guess<br/> <br/><b>Tags:</b> 2girls absurdres arm_rest ayame_(grotesqqque) black_capelet black_dress black_eyes black_flower black_hairband black_rose blonde_hair capelet closed_mouth commentary copyright_name crossed_arms crossover dress duo flower flower_hairband frilled_dress frilled_sleeves frills full_body ghost_yoru_no_hate goth_fashion gothic_lolita grotesqqque hairband hand_on_another's_back headdress highres lolita_fashion long_dress long_hair long_sidelocks long_sleeves looking_at_viewer lying lying_on_lap lying_on_person multiple_girls nike_(ghost_yoru_no_hate) nishigori_atsushi nocturn:_en_cette_nuit_grotesque official_art on_stomach polka_dot polka_dot_dress red_eyes rose sidelocks signature sitting smile yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/a4b3ac307fa2a941e543cee1101f282376f55b39.jpg\">original size</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_49.mp3"
+        }
+      ]
+    }
+  }
 }

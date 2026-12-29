@@ -1,5 +1,365 @@
 {
-  "error": "Failed to fetch: Request failed with status code 503",
-  "timestamp": "2026-12-28T23:39:17.881Z",
-  "_translated_at": "2026-12-28T23:56:03Z"
+  "rss": {
+    "$": {
+      "version": "2.0"
+    },
+    "channel": {
+      "title": "Safebooru Yuri - فید RSS",
+      "link": "https://github.com",
+      "description": "جدیدترین تصاویر یوری از safebooru",
+      "item": [
+        {
+          "title": "",
+          "link": "https://x.com/hibioes/status/2137477863918219573",
+          "image": "https://safebooru.org/samples/4453/sample_0786c92149421b345011b58721ef0c35e172c7d0.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> genshin_impact<br/> <br/><b>شخصیت(ها):</b> columbina_(genshin_impact) sandrone_(genshin_impact)<br/> <br/><b>برچسب‌ها:</b> 2دختر_لباس_مقاله_مقالهhibioes highres holding holding_مداد_موهای بلند_کناره_موهای چندرنگ_موهای چندرنگ_دخترانه چند بال مداد بنفش_موی بنفش_رگه های بنفش روبان کوتاه_مو_با_قفل_بلند قفل های ساده_زمینه رگه دار_موهای دو رنگ_موهای_بلند_موهای_بلند_موهای سفید_پشت_پشتیوری<br/> <br> <a href=\"https://safebooru.org/images/4453/0786c92149421b345011b58721ef0c35e172c7d0.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2023/10/12/21/52/08/112494154_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_d1c9f50d952d935da0a7318c232d63930ca99c83.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha mahou_shoujo_lyrical_nanoha_a<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب‌ها:</b> black_surves blackgirlt 2مشکی_ران_بلند_مو آبی_آبی_آبی_تریم رژگونه لبه قهوه ای_کمربند شنل_دهان بسته ابرهای ابری_آسمان نظر_درخواست لباس دوتایی سرنوشت_تستاروسا سرنوشت_تستاروسا_(شکل_رعد و برق)_(دوم) دستکش بدون انگشت ناخن دستکش دستکش مو_روبان بلند_بالا_قفل_دار_دستکشدختر_جادویی_ماهو_شوجو_غزلی_نانوها_فیلم_دوم_دخترهای چندتایی_یک_چشم_بسته_دهان_باز_نارنجی_موی پرتقال_حاشیه_پرتقالی_آستین_قرمز_آستین_قرمز روبان_دم دوقلوی پهلو دامن آسمون لبخند تکامچی_نانوهاtakamachi_nanoha_(mode_sacred)_(دوم) ران-بالا دم دوطرفه_شنل دو طرفه_پارچه_موهای_بلند_بنفش_چشم سفید_لباس سفید_روبان_سفید دامن سفید yula-w yuri<br/> <br> <ahref=\"https://safebooru.org/images/4453/d1c9f50d952d935da0a7318c232d63930ca99c83.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_1.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2015/02/02/01/40/01/48509317_p0.jpg",
+          "image": "https://safebooru.org/images/4453/4665148f85149461c95c021b7f4139c4222e9722.jpg",
+          "description": "<b>حق نشر:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha_strikers<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2girls :d ahoge bardiche_)(assault)مشکی_دستکش مشکی_روبان مشکی_ران بلند بلوند_موی_آبی_آبی_آبی_آبی_تریم رژگونه سینه دکمه های شنل ابرها نظر_درخواست گاوچران_شات بریده_ژاکت روز لباس دو سینه دوتایی انگلیسی_متن سرنوشت_تستاروسا سرنوشت_تستاروسا_(تکانه_گلوبون_فرم_انگشتی)نگه داشتن_کاپشن ژولیت_آستین_موهای بلند_آستین بلند_نگاه_به_دختر_جادویی_دیگر_دخترهای چندتایی_دهان_باز_موی_نارنجی_در فضای باز_پر_آستین_بالا بردن_قلب روبان_چشم قرمز قفل‌های کناری لبخند آسمانی کارکنان takamachi_nanoha_takamachis_tonkotsu_kurage twintails very_long_hair white_cape_white_jacket white_ribbon yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/4665148f85149461c95c021b7f224139\">",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_2.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2025/01/04/22/45/38/125904118_p0.png",
+          "image": "https://safebooru.org/images/4453/e7dab5171b6b76a01dc8d67f68270ac56b836e68.png",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls black_rubbon black_جوراب blonde_hair blue-shirtیقه_پیراهن_نظر_درخواست_برش_کت_کت لباس روز دوتایی چشم_تماس افتادن_گلبرگ سرنوشت_تستاروسا_موی شناور_روبان بلند بالا دست نگه داشتن_کت_موی بلند_آستین_بلند_نگاه_به_یکی دیگر misaki_690_دخترهای چندتایی_گردن_روبان_پرتقالی_پرتقالی_پرتقالیروبان_قرمز_کفش_کفش_قرمز نوار ملوان_مرجع_مدرسه_یونیفرم سیشو_دبستان_دبستان_پیراهن کفش یکدست_آستین کوتاه_شلوارک دم دوقلو جوراب آسمونی لبخند ایستاده تکامچی_نانوها دم دوقلو_خیلی_بلند_موهای بلند_بنفش_چشمهای سفید_لباس گشاد_سفیدیوری<br/> <br> <a href=\"https://safebooru.org/images/4453/e7dab5171b6b76a01dc8d67f68270ac56b836e68.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_3.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2023/06/01/23/54/20/108640478_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_81911969d6af6815a4cf7aa77be0bbd2e4e6e049.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> yuuki_yuuna_wa_yuusha_de_aru yuusha_de_aru<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls :d ^_^ absurdres bluesky_styleقهوه ای_کت_بسته_چشم_ابرها نظر_درخواست روز دوتایی خز_یقه gig99 دستکش پوزخند مو_زیورالات_مو_تقویت سر_کلاه_با هم کلاه ایمنی بالا نگه داشتن_نپوشیده_کلاه کلاه کاپوت_پایین کلاه کاپشن_کاپشن_کاپشن_کاپشن بلند_موتورسیکلت_موتور_موتور باز_کلاه_کلاه_خاموشلبخند آسمان کوتاه_موی درخت tougou_mimori unworn_headwear unworn_helmet upper_body yuri yuuki_yuuna<br/> <br> <a href=\"https://safebooru.org/images/4453/81911969d6af6815a4bee0jpg6815a4bee0b7e2049400494949748894040199694948888994400199499999940000004a7اندازه</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_4.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/hn_sit_/status/2060194422474809498",
+          "image": "https://safebooru.org/images/4453/85ead547c8d5728e6b12192b86b8420a8d984d8a.jpg",
+          "description": "<b>حق نشر:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2دختران_جایگزین_لباس_برهنه_شانه_بلند_رژگونه_موی بلوند پاپیون گونه‌ها_به_شاتدوتایی سرنوشت_تستاروسا_لباس پُردار_آستین_فرل مو_روبان_سر_باهم قلب_دست_قلب_دست_دوتا بلندتر hn_sit_lolita_fashion_hair_long look_at_viewer_viewer multiple_girls_one_eye_closed_nange_hair_closed_nange_looksleevesleevesleevesleeves_backgroundsدرخشش takamachi_nanoha ران بلند دم دوقلو غیرقابل ترجمه_نظر_موهای_بلند_بنفش_چشم_سفید_پس زمینه_سفید_لباس_سفید_روبان_سفید_ران_ران یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/85ead547c8d5728e6b12192b86b8420a8d984d8a.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_5.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2022/06/05/10/19/31/98838487_p0.png",
+          "image": "https://safebooru.org/images/4453/3b7192476454548ed106ddb60e268fc3366126ed.png",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls ahoge blonde_hair blue_eyes blush_requested blush capeدستکش_موی شناور_میان_چشم_مو_روبان گرفتن_دست_گرفتن_اسلحه در کنار هم قرار گرفتن_موهای بلند_دختر_جادویی_دیگر چندتایی_دختران_چند نما_دهان باز_نارنجی_موی_قرمز روبان_چشم_قرمز_کوتاه_دوقلو قفل های کناری_پشت_زمینه_سادهtakamachi_nanoha_(mode_original) دم دوقلو upper_body وارونه v-shaped_ebrows weapon white_background white_ribbon yuri<br/> <br> <ahref=\"https://safebooru.org/images/4453/3b7192476454548ed106ddb60e268fc3366126ed.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_6.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2021/09/03/14/42/47/92438475_p0.png",
+          "image": "https://safebooru.org/samples/4453/sample_7c462b3e55210d636d8bf6d16ff19ed0fb416c65.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls absurdres artist_name کمربند_دستکش نامتقارن black_gloves black_ribbon black_black boxs_thighhighesبسته_دهان_ابر_کت_کامنت_درخواست cropped_کت با تاریخ لباس دو سینه دوتایی fate_testarossa fate_testarossa_(فرم_تکانشی)_دستکش_بدون انگشت_شور_موی_ماه کامل دستکش دستکش مو_روبان بلند نگه داشتن_جعبه_جعبه_جلد_جعبه_جواهرات_لونز_لیز_لنگنگاه_به_یکی دیگر دختر دم_اسبی_جادویی_کم_اسبی_ماهو_سنکی_غزلی_نانوها_زور_ازدواج_پیشنهاد دامن کوتاه نامتناسب_دستکش ماه چندتایی_دختران شب نارنجی_موی خارج از منزل_دست_خود_دست_باهم_لبهای باز شده_لبهای دم اسبی پفی_آستین_قفلی دم_کمربند قرمزتک_دستکش دامن آسمان لبخند ستاره_(آسمان) ستاره_آسمان takamachi_nanoha takamachi_nanoha_(بیشتر از_حالت) اشک ران_بالا_موهای_بلند_بنفش_چشمهای سفید_شنل_سفید_کت_سفید_روبان_سفید yuri zettai_ryouiki <br><br><br>href=\"https://safebooru.org/images/4453/7c462b3e55210d636d8bf6d16ff19ed0fb416c65.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_7.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2010/11/16/21/20/31/14609665_p0.jpg",
+          "image": "https://safebooru.org/images/4453/9566108d3ae533a15b1ae6f8199011807aab7d5a.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2دختران_بلوند_موهای_بلند_چشم_بسته_دهان_بسته_نظر_درخواست دو نفر رو در رو fate-heading_testarossa-fore-face_testarossagradient_background heads_together letterboxed_hair_long_sleeves_sleeves_in_garing_a other_securities_girls yck_rubbon_nange_hair profile moi_narange eye_red_rubbon rubbon sailor_collar school_uniform sidelocks side_background simple_background smilebody takamachi_nanoha takamaperha_ twintails <br><br><br><br><br>href=\"https://safebooru.org/images/4453/9566108d3ae533a15b1ae6f8199011807aab7d5a.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_8.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2013/03/15/00/05/30/34248296_p0.jpg",
+          "image": "https://safebooru.org/images/4453/cc3ac206be70c6402106eb65f5e465baa3073f19.jpg",
+          "description": "<b>حق نشر:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2دختران بازو_بالا_شانه_برهنه_بلوند_رژگونه_بلند_موی_قهوه ای کمان_قهوه ای_موهای_قهوه ای کاراکتر_name_requestaexted_eyesاز_سمت_کمان_تولد_تولدت مبارک آغوش تکیه_بر_فرد_موهای_بلند_کم_بسته_موهای بلند_چند_دختران نمایه_دهان باز رسیدن به حلقه های پهلو نشسته لبخند بی آستین sorato_(astllatte) takamachi_nanoha ران-بالا_موهای_بلند_سفید_پس زمینه یوری <br><br><br>href=\"https://safebooru.org/images/4453/cc3ac206be70c6402106eb65f5e465baa3073f19.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_9.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2018/08/17/12/25/33/70242193_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_48f6ed3161d3e7c53f0a670ba6be6622a40e9a82.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2 girls absurdres alternate_costume animal_print پشت به پشت بامبو سیاه_کیمونو بلوند بلوندسشایراستخوان ترقوه نظر_درخواست روز دوتایی سرنوشت_تستاروسا ماهی_چاپ_گل_چاپ گل تمام_بدن_گلدفیش_چاپ_گل_مو_زیورآلات بلند_ژاپنی_لباس کیمونو_موهای بلند_آستین_بلند نگاه_به_دختر چندتایی_دیگر نورن اوبی_دهان_باز_نارنجی_موهای بیرون از خانه طرح کلی_دست_رشته_خارجseal_impression sidelocks آسمان لبخند ایستاده tabi takamachi_nanoha tanabata tanzaku دم دوقلو بنفش_چشم سفید_سفید_کیمونو سفید_طرح_آستین گشاد یوکاتا یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/48f6ed3161d3e7c53f0a670ba6be6622a40e9a82.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_10.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/07/19/07/31/05/147367473_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_38bc9e28c899761694cbe3267dae36d20bb330db.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls absurdres ao_(aymr6215) blonde_hair blue_necktie blush_request_toured_eyدوتایی فراتر_سرنوشت_یکنواخت_تستاروسا_مو_بین_چشمهای نیم تنی_دست_رو_بازوی_دیگری بلند نگهداشتن_کت_کاغذی_موهای بلند_آستین_بلند ماهو_شوجو_غزلی_نانوها_بیشتر:_تفنگ_بلوز_انتقام_چند_دهان_باز_کاغذ یقه باز_دخترانکراوات_بنفش_قرمز_چشم_قرمز_پیراهن_موهای_قرمز کنار_دم اسبی قفلهای ساده_پس زمینه لبخند takamachi_nanoha tie_clip_موهای_بلند_سفید_پیراهن یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/38bc9e28c899761694cbe3267dae36d20bb330db.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_11.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Shiyoi296633/status/2068218341362458920",
+          "image": "https://safebooru.org/samples/4453/sample_b9143eeeb359e2fe9b9d818f5e57c8af40d2122a.jpg",
+          "description": "<b>حق نشر:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2دختر؟کیف مشکی_روبان بلوند_موی بلوند دسته گل قهوه ای_دامن_دهان بسته شبدر نظر_درخواست دوتایی ریزش_گلبرگ سرنوشت_تستاروسا گل چهار برگی_شبدر از_کنار_موی_پول_تن_روبان نیمه_آپدو بلند نگه داشتن هلدینگ_ دسته گل هولدینگ_دسته_شبدر ژاکت شبدری_کت_شبدری_دمبله_موهای بلند_تستاروساگلبرگ چندگانه_دختر گلبرگ صورتی_گل پروفایل دم اسبی قرمز_کیف قرمز_چشم قرمز_موی قرمز روبان ملوانی_یقه پیراهن شیویی کفش شورت قفل ساده_پس زمینه جوراب دامن نشسته سخنرانی_حباب صحبت_رژگونه_گفتنی_سوال_مارک ایستاده takamachi_nanoha very_long_hair whiteback_background_keysیوری<br/> <br> <a href=\"https://safebooru.org/images/4453/b9143eeeb359e2fe9b9d818f5e57c8af40d2122a.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_12.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://bsky.app/profile/did:plc:jcfvrbjvul6zxmhokxssml5q/post/3lddryq4rcc2a",
+          "image": "https://safebooru.org/samples/4453/sample_3fe02c632c8472d6991c13e0ec4db670b52430e2.jpg",
+          "description": "<b>حق نشر:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha mahou_shoujo_lyrical_nanoha_a<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها: bluende bluesky_2بسته_چشم_بسته_دهان_ابرها نظر_درخواست تاریخ لباس روز دوتایی رو به روی_یکی دیگر در حال سقوط_گلبرگ سرنوشت_تستاروسا شناور_موی پیشانی به پیشانی از_سمت_سمت fth-0529_(مالتی) مو_روبان سر_باهم_دست_گرفتن_دستهای افقی ژاکت بلند_لباس_لباس_هو_اندورسگلبرگ صورتی_گلبرگ پروفایل نرده نوار روبان قرمز مدرسه_یونیفرم seishou_Elementary_school_یونیفرم seishou_Elementary_school_یونیفرم کوتاه_دو قلوهای پهلوی امضای آسمان لبخند ایستاده takamachi_nanoha twintails very_long_hair watermark white_dress white_blacket white_ribbon yuri<br/> <br> <ahref=\"https://safebooru.org/images/4453/3fe02c632c8472d6991c13e0ec4db670b52430e2.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_13.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Carina_Campane/status/1536665468723167232",
+          "image": "https://safebooru.org/samples/4453/sample_d086b7adcab7551e3832bea959acd0eaded39930.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls absurdres animal_ears apron artist_nameکریستین_کتورا کمیسیون_نام_کمیسیون_آپلود پرده کاناپه لباس پشمک_پیش بند دستکش مو_حلقه_دست_روی_صورت_دیگری_کوسن_قلب_بالا داخل خانه عنبیه_مستریا!سینه های دراز_دختر خدمتکار_سرپوش چندتایی_دختران natsuoto_rito olivie_cromwright_دهان باز_صورتی_کمان صورتی_موهای بلند_داخلی_ابروهای کوتاه_دوقلوهای کناری نشسته کوچک_سینه دم متشکرم_شما ران-بالا-دم دوقلو waapronbo_eywhite_thighhighs window yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/d086b7adcab7551e3832bea959acd0eaded39930.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_14.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/07/08/00/23/43/146944807_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_cb7a52b92fa2741ae9994d4051c456f0fbcbf595.jpg",
+          "description": "<b>حق تکثیر:</b> lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2girls absurdres artist_name blonde_hair Chinese_commentary blonde_moutheding commentary_request duo fate_hair_ribsaجادویی_دختر matsuo_ringo چند_دختران پرتره_موی_نارنجی_قرمز_چشم_قرمز_نگین روبان چرخشی_تقارن قفل‌های کناری لبخند takamachi_nanoha وارونه بنفش_چشم سفید_روبان یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/cb7a52b92fa2741ae9994d4051c456f0fbcbf595.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_15.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2017/09/04/23/27/08/64793424_p0.png",
+          "image": "https://safebooru.org/samples/4453/sample_1aba0f0c261842c7ef6753df1526963d8701a55b.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> lyrical_nanoha mahou_shoujo_lyrical_nanoha<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls black_ribbon black_shirts blonde__back blurryground blue_eyescanon_event کودک ابرهای یقه_پیراهن_نظر_درخواست گاوچران_شات گریه گریه_با_چشمان_لباس روز باز دوتایی چشم_تماس سرنوشت_تستاروسا ناخن شناور_مو مو_روبان بغل ژاکت_موهای بلند_آستین بلند_آستین بلند_به_یکی دیگر_دختران_خارج_دختر_خارج_از_خارج_دختران_خارج_بخار نگاه کردنروبان_چشم_قرمز صحنه یقه_ملوان_مرجع مدرسه_یونیفورم سیشو_دبستان_دبستان_پیراهن لباس فرم_آستین کوتاه_دم دوقلو شورت کناری آسمان خراش آسمان خراش سومیت تکامچی_نانوها درخت اشک دم دوقلو_بلند_موهای_بلند_سفید_حاشیه_سفید_لباس_سفید_لباس_سفیدیوری<br/> <br> <a href=\"https://safebooru.org/images/4453/1aba0f0c261842c7ef6753df1526963d8701a55b.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_16.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/24/23/44/52/153655940_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_aa5acc77ac4197b1d0ef69b41a0398ffac5cd7ce.jpg",
+          "description": "<b>حق نشر:</b> mahou_shoujo_madoka_magica mahou_shoujo_madoka_magica_(انیمه)<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2دختر antler_ribbon bluesh_cloesنظر شنل کریسمس_درخواست لباس پیشانی_جواهر_ترکیب شده_شنل خز_تریم نگین مو_زیورآلات کلاه کلاه بلند_بالا_به_بیننده_جادویی_دختر mahou_shoujo_madoka_magica_magia_exedra miki_sayaka miki_sayaka_(buongiros_natale)نت_موسیقی_تزیین_موی_جایگزین لباس رسمی_یک_چشم_بسته پوریگتسو قرمز_چشم_قرمز_قرمز_قرمز_موهای_قرمز ساکورا_کیوکو sakura_kyoko_(یولتاید_هدیه) بابا نوئل لبخند روح_گوهر_(madoka_magica) یوری<br/> <br> <br>href=\"https://safebooru.org/images/4453/aa5acc77ac4197b1d0ef69b41a0398ffac5cd7ce.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_17.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/mastrocecchi/status/1739008950794592469",
+          "image": "https://safebooru.org/samples/4453/sample_bc1f608710fd820349f59117677d199d3b8031cf.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> avatar_legends the_legend_of_korra<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 3girls 4boys absurdres arm_around_neck arrow_(symbol) blueyshairhaباب_کات بولین حمل کننده_چشم بسته تفسیر پوست تیره_زنانه_پوست_تیره_انگلیسی_نظر سایه چشم_صورت_موی بزی_چشم سبز_مو فر_بالا_پنج_بالا بغل_حیوان ikki_(افسانه_کورا) بوسه بوسیدن_گونه رژلب آرایش makostroce_ملو_(افسانه_کورا) چند_پسر چند_دختر ناگا_(آواتار) یک_چشم_نارنجی_بسته_چشم_پرتقالی_خرس_سگ_بنفش_سایه_چشم قرمز_لپ_کوتاه_موی_کوتاه شانه_حمل_میخ_سیخی_موی خالکوبی تنزین_(افسانه_کورا) یوری <br><br><br><br><br><br><br><br>href=\"https://safebooru.org/images/4453/bc1f608710fd820349f59117677d199d3b8031cf.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_18.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/wendy_1201_0v0/status/2110370044832014406",
+          "image": "https://safebooru.org/samples/4453/sample_ad9861704c9f3abd30635839b44a664c9cb76be6.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2 دخترانه بافته شده پاپیون حاشیه‌ای بافته شده_دم اسبی ضد گلوله_جلیقه‌ای از نمای نزدیک شرح پوشیده شده_دهان دوتایی_انگشتی_کنار چشممو_کمان_تزیین مو_روی_شانه گیره موی بلند ضمنی_بوسه کنا_(گلوله عشقی) زمانو_(گلوله عشق)_موی بلند_نگاه_در_گلوله عشقی دیگر گم شده_سرپوش تک رنگ چندرنگ_موهای چندتایی_دخترانه_پس زمینه_قرمز خال قرمز_مرز خال قرمز_کوتاه_کوتاهزیپ یوری یوری یقه دوقلو wendy_1201_0v0<br/> <br> <a href=\"https://safebooru.org/images/4453/ad9861704c9f3abd30635839b44a664c9cb76be6.jpga\">",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_19.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/29/08/59/48/153861955_p0.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_2e09b979f72ea601787c6368c9fd3986a9a967a5.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> honkai_(سریال) honkai_impact_3rd<br/> <br/><b>شخصیت(ها):</b> vita_(honkai_impact)<br/> <br/><b>برچسب‌ها:</b> 2girls absurdres ahoge_pled greenhas.موی خاکستری_بین_چشم_مو زیورآلات بلند حلقه_گوشواره_انگشت قفل شده_زیورآلات کره ای_نظر_نگاه_بیننده_موی_متوسط_چند_دختران_رسمی_لباس_جایگزین صورتی_چشمهای خودپسندی_بدون_خود سئودام300 smile togavita_(lone_planetfarer)_(honkai_impact) vita_(salt_snow)_(honkai_impact) یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/2e09b979f72ea601787c6368c9fd3986a9a967a5.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_20.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://vita-divata.tumblr.com/post/747587122708594688",
+          "image": "https://safebooru.org/samples/4453/sample_86fdfb0843e4f0f9ce935dd36a1392a520d66576.jpg",
+          "description": "<b>حق نشر:</b> avatar_legends the_legend_of_korra<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 3girls arms_behind_back asami_sato black_hair bob_acheyes_commentaryshighres kiss korra kuvira_(legend_of_korra) خال موی بلند خال_زیر_چشم_چندین_دختر مهر دم اسبی_(حیوان) پیراهن جدی_مو کوتاه_آستین_پیراهن بدون آستین_پیراهن_بی آستین_ویتا-دیواتا یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/86fdfb0843e4f0f9ce935dd36a1392a520d66576.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_21.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://www.kadokawa.co.jp/product/322609000430/",
+          "image": "https://safebooru.org/samples/4453/sample_b591079a8bb32257c96d69d75938c54864b0b6f6.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2دختران_مشکی_موی_آبی_مهار تار_پس‌زمینه رژگونه بسته_چشم‌ها نظر_درخواست_فنجان_غذا_نوشیدنی_فنجان_نوشیدنیآستین‌های فرفری‌دار gakuen_no_ohimesama-kei_joshi_ga_oujisama-kei_joshi_o_kouryaku_shiyou_to_suru_hanashi gradient_hair hachiouji_iori_مو_زیورآلات هاناساکی_هیمنا_روی_دست_دست_دیگری_بالا_رسونه_هنگامبرگزاری_فنجان_نوشیدنی_غذای_ژاپنی_کیمونو_کودو_ارو_آستین_بلند_چندرنگ_موهای چندتایی_دخترانه_تصویر_رومان_تصویر_رسمی_هنر_دهان باز_چنگ_باز_موهای_صورتی_چشم_صورتی_موی صورتی_کیمونو ارسی ارسی_فره دوم_ترجمه_منبع_سفیدکیمونو_منبع_برداشتن_به سمت بالایوری<br/> <br> <a href=\"https://safebooru.org/images/4453/b591079a8bb32257c96d69d75938c54864b0b6f6.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_22.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/29/05/10/55/153857962_p9.jpg",
+          "image": "https://safebooru.org/samples/4453/sample_0882a4437407dbffb4ec1374011e79525dda4acb.jpg",
+          "description": "<b>حق تکثیر:</b> touhou<br/> <br/><b>شخصیت(ها):</b> doremy_sweet komeiji_satori<br/> <br/><b>برچسب‌ها:</b> 2دختر آبی_موی_آبی_چشم_بسته نظر انگلیسی_نظریه_فرهنگ_بند_موی_خوشه_دار_انواع_دختریniwaniwapii purple_hair red_hat_cut_hair yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/0882a4437407dbffb4ec1374011e79525dda4acb.jpg\">اندازه اصلی</a",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_23.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/niwaniwapiii/status/2137339315349016650",
+          "image": "https://safebooru.org/images/4453/d396f03807357434447cb92345528c8192c5e363.jpg",
+          "description": "<b>کپی رایت:</b> touhou<br/> <br/><b>شخصیت(ها):</b> shameimaru_aya<br/> <br/><b>برچسب‌ها:</b> 2دختر بچه_حیوانی پرنده پرنده_دختر_مشکی_بلند_موی چیبی جوجه بسته_چشم های بستهniwatari_kutaka open_mouth خواب آلود خروپف یوری<br/> <br> <a href=\"https://safebooru.org/images/4453/d396f03807357434447cb92345528c8192c5e363.jpg\">original size",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_24.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/8_star_kohaku/status/2137386304115482890",
+          "image": "https://safebooru.org/samples/4453/sample_93c1e07c5aa38443820bd2608b2f5d4a08fa748d.jpg",
+          "description": "<b>حق نشر:</b> نمی توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2دختران_مشکی_شکوفه_آبی_چشم_آبی_موی_آبی_گردن_آبی_گردناب تار_مهار_پس زمینه رژگونه پاپیون_سینه بسته-روبه‌روی_دیگر_دامن_آستین_پردار_موهای شناور_فرلز gakuen_no_ohimesama-kei_joshi_ga_oujisama-kei_joshi_o_kouryaku_shiyou_to_suru_hanashi gradient_hair gray_hair_hair_bow_hair_bow_hair_bowهاناساکی_هینا_دست_روی_پشت_دیگری_دست_روی_سینه_دیگری_دست_روی_سر_دیگری بلند بالا قدردانی_ارو_موهای بلند_نگاه_به_موهای_متوسط_دیگر_موهای چندرنگ_دخترهای چندتایی_کمان_چندتا_نما کراوات_رمان_تصویر_رومان_پنجره_باز_هنر_پینکمدرسه_یونیفرم اسکرانچی پیراهن ثانویه_منبع پیراهن_آستین کوتاه_دهان_آستین_دامن_بالا_پشت_پشت_سینه_کوچک لبخند ژاکت_جلیقه ترجمه_درخواست دو_رو_بالا سفید_پیراهن_سفید_برش گرگ_مچ_اسکرانچی یوری<br/> <br>href=\"https://safebooru.org/images/4453/93c1e07c5aa38443820bd2608b2f5d4a08fa748d.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_25.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/mimasa71/status/2137632326649856392",
+          "image": "https://safebooru.org/samples/4453/sample_98dada81cb650754609778eb27441100a6373e6b.jpg",
+          "description": "<b>حق چاپ:</b> project_sekai<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2girls asahina_mafuyu black_cardigan black_جوراب شلواری ژاکت کش باف پشمی_آبی_چشمهایhand_in_another's_hair hand_on_own_stomach highres lap_pillow light_blush long_hair long_sleeves looking_at_another looking_down looking_up lying mimasa71 miyamasuzaka_girls'_academy_school_uniform multiple_girls neckerchief on_back open_cardigan open_clothes pantyhose pleated_skirtارغوانی_موی قرمز_گردنی یقه_ملوانی_مدرسه_یونیفورم مشترک_سخنرانی_پیراهن_حبابدار دامن آستین_گذشته_مچ سخنرانی_حباب_فکر_حباب_موهای_بلند_بنفش_چشمهای_سفید_زمینه_سفید_سفید_یقه_ملوانی yoisaki_kanade yuri <br><br><br>href=\"https://safebooru.org/images/4453/98dada81cb650754609778eb27441100a6373e6b.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_26.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Cheritz_DL/status/2137428341191856562",
+          "image": "https://safebooru.org/images/4453/46821963b0281c59844b06072c7715ec0a809da2.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls brown_eyes brown_hairprotagonist_(susanghan_messenger) لبخند موی کوتاه susanghan_messenger یوری<br/> <br> <a href=\"https://safebooru.org/images/4453/46821963b0281c59844b06072c7715ec0a809>da",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_27.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://characterhub.com/profile/ShienaScarlet?tab=posts",
+          "image": "https://safebooru.org/samples/4453/sample_1ef7ee756b290166c037ef6d54f2b1a38af9433a.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> اصلی touhou touhou_lostword<br/> <br/><b>شخصیت(ها):</b> remilia_scarlet<br/> <br/><b>برچسب‌ها:</b> 2girls absurdly_long_hair arms_iround_neckکاراکتر قرضی پاپیون قهوه ای_موهای بسته چیبی_چشم بسته_دهان_بسته سفارش زن و شوهر لباس نوازش لباس_پیراهن دوتایی نیش نگین مو_بین_چشم هانزیا۰ بلند نگه داشتن_کمر دیگری_دست گرفتن_کمر بغل کردن_موهای بلند_دخترهای چندتایی oc_x_canon redbown_wheel_redremilia_scarlet_(tiny_devil_mitress) روبان shiena_(shiena_scarlet) پیراهن_مخلوط شینا کت و شلوار مو کوتاه_پس زمینه شفاف_موهای_بلند بالهای حاشیه سفید یوری zun_hat<br/> <br> <ahref=\"https://safebooru.org/images/4453/1ef7ee756b290166c037ef6d54f2b1a38af9433a.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_28.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/you_hua49977/status/2126921131131392217",
+          "image": "https://safebooru.org/samples/4453/sample_94951ff9475b95c080543f1c21bad8e2e9fe576e.jpg",
+          "description": "<b>حق نشر:</b> honkai_(سریال) honkai_gakuen<br/> <br/><b>شخصیت(ها):</b> kiana_kaslana<br/> <br/><b>برچسب‌ها:</b> 2girls absurdres ahoge سینه‌های زوجلبخند_موی_باز_دهان_بنفش_سخن_حباب_بنفش_چشمهای سفید_موی_hua49977 یوری<br/> <br> <a href=\"https://safebooru.org/images/4453/94951ff9475b95c080543f1c21bad8e2e2e9>>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_29.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/WheLooloong/status/2137562725366771856",
+          "image": "https://safebooru.org/samples/4453/sample_511d259e69912fdd2afbf2b492c94533acfb90d8.jpg",
+          "description": "<b>حق نشر:</b> bang_dream!bang_dream!_it's_mygo!!!!!<br/> <br/><b>شخصیت(ها):</b> misumi_uika togawa_sakiko<br/> <br/><b>برچسب‌ها:</b> 2دختران_black_black_blank blonde_hair blue_hair_closed_eyes_mouth بسته_دهان_بسته_نظر_کامنتی_لغو کره ایموی بلند_موی_متوسط_چند_دختران_نقطه_کلاهی_اشتراک گذاشته_گوشی ساده_پس زمینه لبخند twitter_username upper_body violet_yees wheloo3th white_background yuri<br/> <br> <ahref=\"https://safebooru.org/images/4453/511d259e69912fdd2afbf2b492c94533acfb90d8.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_30.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://i.pximg.net/img-original/img/2026/12/28/19/00/32/153835332_p0.png",
+          "image": "https://safebooru.org/samples/4453/sample_2dd6b11e566e875fdd9d6d00845fdfcc336152a5.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2 دستکش دخترانه_روی_میز_سیاه_دستکش_کلاه_مشکی_جلیقه_آبی_چشم‌های قهوه‌ای_موی_قطع_برش_دخترانfirtho_(silver_palace) gloves پوزخند موهای_روی_یک_کلاه_چشم بلند_موهای بلند_آستین_دختر_چند_دختر munin_(silver_palace) پیراهن_بنفش_مو کوتاه_نقره_قصر لبخند سخنرانی_میز حباب بسیار_جلیقه_موی_بلند wagariro_دستکش_سفید_پیراهن_yellowhref=\"https://safebooru.org/images/4453/2dd6b11e566e875fdd9d6d00845fdfcc336152a5.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_31.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/KerimKa31328031/status/2137571048149389325",
+          "image": "https://safebooru.org/samples/4453/sample_b76f45c51b03e409afdca41ef1defec282241121.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 3girls ashley_(cinderella)_(silver_palace) ashley_(silver_palace) blackhat_gloveshouldersمشکی_جلیقه_بلوند_موی_آبی_آبی_رژگونه_آبی_رژگونه سوخته_لباس شنل_دهان بسته_دهان کمدی_قطره_عرق_نظر_درخواست گاوچران_شات تاج تغییر شکل لباس دو نفره_فدورا_موهای آتشین_از_بغل_دستکش_موهای_خاکستری_موهای_خاکستری_موهای_خاکستری_موهای_خاکستری_موی_بین_چشمهای_بین_کاکاکا31کره ای_کامنتی_مو بلند_بلند_آستین_بلند عشق_مثلث_دخترهای چندتایی munin_(قصر_نقره ای) پیراهن جوراب شلواری شورت کنار قصر نقره ای_قصر ساده_پس زمینه بدون آستین لباس بدون آستین لبخند ایستاده touko_35 خیلی_بلند_جلیقه_موی_بلند جلیقه_بلند_بنفش<br> <a href=\"https://safebooru.org/images/4453/b76f45c51b03e409afdca41ef1defec282241121.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_32.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/BVSOOK/status/2137605114945020340",
+          "image": "https://safebooru.org/images/4453/8a7d0b4c26349423d5c45092b972ab1227515b1d.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> touhou touhou_(pc-98)<br/> <br/><b>شخصیت(ها):</b> hakurei_reimu<br/> <br/><b>برچسب‌ها:</b> 2 دختران رژگونه کمان_چشمان بسته_دهان_بسته_نظر_درخواست hair_cloimtheshakure_کاتاجینو کیمونو تکیه_رو_فرد_موهای بلند_آستین_بلند میرا_(توهو) چندتایی_دخترهای دم اسبی بنفش_مو قرمز_جلیقه خوابیده خواب_رو_فرد_سووووووو2 جلیقه بنفش_چشم سفید_کیمونو یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/8a7d0b4c26349423d5c45092b972ab1227515b1d.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_33.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/AmeYummy_/status/2137524036611829875",
+          "image": "https://safebooru.org/images/4453/d315a1be8fbb15a4cbb31c3167b9c6f2bac311ce.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> pokemon pokemon_legends:_z-a<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls ameyummy apron artist_name رژگونه بافته braided_ponytailskinfeدستکش خاکستری_موی_خاکستری_دست_رو_صورت_دیگری_قلب بین نژادی_(پوکمون) جواهرات lebanne_(پوکمون)_موی بلند_نگاه_به_خدمتکار دیگه_پیشبند خدمتکار_سرپوش_چندتا_دختران_دهان_باز_حلقه_موی_بنفش_ساده_زمینه_لبخند خیلی_زمین_هییریوری<br/> <br> <a href=\"https://safebooru.org/images/4453/d315a1be8fbb15a4cbb31c3167b9c6f2bac311ce.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_34.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://www.rednote.com/discovery/item/6b307736000000002a00642b?xsec_token=ABq9bosGUgZ0yqnJUZMZc7SKTP38ELLaAlDDWV6MD1pKc=",
+          "image": "https://safebooru.org/samples/4453/sample_4b16e44be8d182dde745d24e4a45ade6055d219b.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> touhou<br/> <br/><b>شخصیت(ها):</b> fujiwara_no_mokou horaisan_kaguya<br/> <br/><b>برچسب‌ها:</b> 2girls alulue1 black_hair حاشیه کمان Chinese_commentary commentary_requestfrill_backآستین‌های خراش دار جلو به پشت ماه کامل مو_کمان دست_روی_گونه_دیگری_دست_رو_صورت_دیگری بلند بالا نگه داشتن_سیگاری_پیپ آستین بلند_نگاه_به_ماه تک رنگ دیگر چندتایی_پروفایل دم اسبی_دخترانه_پروفایل دم اسبی_چشم های سفید_قرمز_چشم سفید نشستهیوری آستین گشاد<br/> <br> <a href=\"https://safebooru.org/images/4453/4b16e44be8d182dde745d24e4a45ade6055d219b.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_35.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/MICLO0065947470/status/2120805169122410579",
+          "image": "https://safebooru.org/samples/4453/sample_24dbb528d7403a1263912291fc2543e14df74bf7.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> atelier_(series)<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls arms_around_neck atelier_arland_(series) atelier_meruru bluebolt_blue_gloeyesآبی_آستین رژگونه پاپیون قهوه ای_کمربند قهوه ای_مو کاپلت نظر_درخواست گاوچران_شات ضربدری_کمربند جدا_شکل_آستین جدا_سر_لباس پشمالو_دامن ژولیده دستکش نگینی طلا_مو_کراوات_تریم طلایی_لباس_دستبلند_دم اسبی بلند نگه داشتن_بغل_بغل_اسلحه بغل_موی بلند_نگاه_بیننده_miclo0065947470 mimi_houllier_von_schwarzlang چند_دختران_لب_صورتی_چشم_صورتی_دامن_بازو_قطبی دم اسبی دم اسبی قرمز_کاپلت دم اسبی قرمز_کاپلت دم اسبیاسلحه دو رنگی_دامن سفید_پس زمینه سفید_دامن یوری<br/> <br> <a href=\"https://safebooru.org/images/4453/24dbb528d7403a1263912291fc2543e14df74bf7.jpg\">اندازه اصلی",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_36.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/neruyuribear/status/2137239536921186744",
+          "image": "https://safebooru.org/images/4453/b0d11607a005abbfed7836db711644ff04c48b4a.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> watashi_ga_koibito_ni_nareru_wake_naijan_murimuri!<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> ... 3girls amaori_renako_unigh blackcholhairپاپیون قهوه ای_موهای بسته_چشم بسته_پیراهن ژولیده_طوسی_دامن مو_زیورآلات بلند بالا نگه داشتن_کت بازویی_دیگری_koto_satsuki_موهای بلند چندتایی_دخترانه یقه_روبان neruyuribear_دهان باز_صورتی_موی_قرمز_کمانه_قرمز_کپیون_Ribnii_Ribniiپیراهن_موهای کوتاه نشسته نشسته_رو_لپ نشسته_رو_فرد دامن لبخند سخنرانی_حباب تعجب عرق قطره ترجمه_درخواست_پیراهن_سفید x_مو_زیور یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/b0d11607a005abbfed7836db711644ff04c48b4a.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_37.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Seodam300/status/2137583381454246280",
+          "image": "https://safebooru.org/samples/4453/sample_762a8c86bbf9ea43648f550f5f7a50938c8f0436.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> honkai_(سریال) honkai_impact_3rd<br/> <br/><b>شخصیت(ها):</b> vita_(honkai_impact)<br/> <br/><b>برچسب‌ها:</b> 2girls absurdresموهای خاکستری_بین_چشم_مو زینت بلند حلقه_گوشواره_انگشت_قلاب شده_زیورآلات_در_بیننده_موهای_متوسط_چند_دخترانه_رسمی_جایگزین_لباس صورتی_چشمهای صورتی خودپسندی_بدون_خود سئودام300 لبخند toga untranslatable_comvita_(lone_planetfarer)_(honkai_impact) vita_(salt_snow)_(honkai_impact) یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/762a8c86bbf9ea43648f550f5f7a50938c8f0436.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_38.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/MICLO0065947470/status/2135763735562371393",
+          "image": "https://safebooru.org/samples/4453/sample_562a738e70c703b9c21d7efbea820362a08ddc22.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> atelier_(series)<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls arm_support atelier_arland_(series) atelier_lulua back_bow bare_thishouldersچکمه پاپیون قهوه ای_کمربند قهوه ای_موی شنل بسته_چشم جدا_یقه_آنج_دستکش_انگلیسی_متن_دستکش_بدون انگشت_دستکش فرل_دامن زواید دستکش نگینی تمام_بدن شیب_موی خاکستری_موی_دست_روی_دیگری_شانه_دیگری_شانه_دیگری شادزانو_باهم_پا_از هم_کم بزرگ_نور_ذرات_موی بلند_نگاه_به_دیگر_نگاه_به_سمت_miclo0065947470 mimi_houllier_von_schwarzlang دامن کوتاه رنگارنگ_موهای چندتایی_گردنبند دخترانه_خود_دست_پیراهن_دست_پشت_پشت_پشت_پشت_پشت_پشتدامن بدون آستین بدون آستین_پیراهن لبخند بی بند بی بند_پیراهن_راه راه_لباس راه راه_ران_ران_بالا_ران_بالا_ران____________________________________href=\"https://safebooru.org/images/4453/562a738e70c703b9c21d7efbea820362a08ddc22.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_39.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/_enoughi_/status/2137238558918521070",
+          "image": "https://safebooru.org/samples/4453/sample_39d09d09a4407f50f65618de5bc98627fb4b2349.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> mahou_shoujo_no_majo_saiban<br/> <br/><b>شخصیت(ها):</b> hikami_meruru housho_margo<br/> <br/><b>برچسب‌ها:</b> black_gloves black_hair butterfly_hair_ornament_requestlei_hair_ornamentدستکش زواید مو_زیور کلاه بلند_دست_گرفتن_دست_جادویی_دختر_رنگارنگ_موهای ارغوانی_مو کوتاه_بالا_کلاه_چشمهای بنفش_سفید_زمینه_آستین_گشاد یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/39d09d09a4407f50f65618de5bc98627fb4b2349.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_40.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/_enoughi_/status/2137238558918521070",
+          "image": "https://safebooru.org/samples/4453/sample_564471f29795dd8ef07c7a090b45ea829054d00a.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> mahou_shoujo_no_majo_saiban<br/> <br/><b>شخصیت(ها):</b> hikami_meruru housho_margo<br/> <br/><b>برچسب‌ها:</b> black_background blonde_hair buttons commentary_request cross_eyaesزینت_موی_دست_گرفتن_زیورآلات_بلند_دختر_جادویی_دختر_باز_لبخند چادر_سفید_لباس_سفید_حجاب x_زیور_مو یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/564471f29795dd8ef07c7a090b45ea829054d00a.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_41.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/Awnnxe/status/2137539722381824161",
+          "image": "https://safebooru.org/images/4453/ee0620b63dfcf53e6d107d5fa5b766ed425b67d5.png",
+          "description": "<b>حق نسخه‌برداری:</b> chainsaw_man<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls awnnxe bare_arms bare_shouldersholding_cigarette leaning_forward makima_(اره_زنجیری) چند_دختر کراوات quanxi_(مرد_زنجیری) پیراهن مخزن_تاپ_پیراهن_سفید یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/ee0620b63dfcf53e6d107d5fa5b766ed425b67d5.png\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_42.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/ikatentabetai/status/2137457611901644907",
+          "image": "https://safebooru.org/samples/4453/sample_97f2ac85305fcce6562ab1002ee87d4d5efb2f76.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> honkai_(سریال) honkai_impact_3rd<br/> <br/><b>شخصیت(ها):</b> songque thelema_nutriscu<br/> <br/><b>برچسب‌ها:</b> 2girls blonde_hair bow chibi_ chibi_bunary_inetمو_بین_چشم مو_بن مو_مصرف بالا ژاکت ikatentabetai کره ای_نظر_موی بلند_نگاه_به_دیگر چندتایی دخترانه_لباس_باز_لباس باز_کت_باز_لب‌های باز پینس‌نز کوتاه_شلوار کوتاه لبخند آهنگ_(آسترالوپ) منگوله thelema_downriscuurees_white_background white_hair yuri<br/> <br> <a href=\"https://safebooru.org/images/4453/97f2ac85305fcce6562ab1002ee87d4d5efb2f76.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_43.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/ikatentabetai/status/2137457908602544261",
+          "image": "https://safebooru.org/images/4453/2834fb563b057c246b6de2e5b5c1d633e44db576.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> honkai_(سریال) honkai_impact_3rd<br/> <br/><b>شخصیت(ها):</b> kiana_kaslana raiden_mei<br/> <br/><b>برچسب‌ها:</b> 2girls ahoge blue_eyes کره‌ای‌ای با دهان بستهیوری_موهای_درنگ_درنگ_به_یک_دیگر_چند_دختر_باز_بنفش_موهای ساده_پس زمینه_بنفش_چشمهای_سفید_موی یوری<br/> <br> <a href=\"https://safebooru.org/images/4453/2834fb563b057c246b6de2e5337614\"اندازه</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_44.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://bsky.app/profile/did:plc:3wlgrmxneroj5ke25ontvbzn/post/3n5p55jeqw227",
+          "image": "https://safebooru.org/images/4453/de314e8a3e5c64a66822227d06642f1e272d4915.jpg",
+          "description": "<b>حق تکثیر:</b> umamusume<br/> <br/><b>شخصیت(ها):</b> nishino_flower_(umamusume) seiun_sky_(umamusume)<br/> <br/><b>برچسب‌ها:</b> 2دختر حیوان_گوش 2 دختر حیوان_گوش مشکی_پیراهن مشکی_چشمهای قهوه‌ای_بلو_ایرجلد_گوش_انگلیسی_نظر گل گل_گیره مو خاکستری_موی_زیورآلات قلب نگهداشتن_زنگ اسب_گوش اسب_دختر اسب_دم اسب_سبک هندی افسار متوسط_موی چندتایی_دخترونه nishino_flower_(casual)_(umamusume) outdoors unallings pink_cardigan(seumaums)کوتاه_مو ساده_زمینه_تک_گوش_پوش نشسته لبخند جوراب دم بنفش_چشم_سفید_جوراب x_مو_زیور_گل زرد یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/de314e8a3e5c64a66822227d06642f1e272d4915.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_45.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/penesilp/status/2137518557353435556",
+          "image": "https://safebooru.org/samples/4453/sample_9f55be5c92c0df4a046363407611feef5c92b75e.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls ahoge ashley_(night_of_efchantment)_(silver_palace) ashley_(band silver_hatdages black_hand)روبان مشکی_ شورت_مشکی_جلیقه_آبی_چشم آبی_موی_قهوه ای_شلوار_چشم بسته_دهان_بسته_نظر_درخواست گاوچران_شات ضربدری_بنگس دستکش فدورا گرفتن_دستکش_دیگری_خاکستری_کلاه موی_بالا_نظر_کره ای_موی بلند_موهای بلند_کره ای_لنگ_جانب_لنگ_لنگ_لنگ_آستین_پالکیقه_روبان رسمی_جایگزین_لباس_دهان_باز در فضای باز جوراب شلواری پیراهن روبانی پنسیلپ شورت کنار قصر نقره ای_آسمان لبخند ایستاده_سر_برگردان_جلیقه_موی بلند_سفید_دستکش_سفید_پیراهن یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/9f55be5c92c0df4a046363407611feef5c92b75e.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_46.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/beeeeesong_good/status/2135758569148739631",
+          "image": "https://safebooru.org/samples/4453/sample_9950e5ad2d827507759c64fd92069aa8ff5c1ce1.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> arknights arknights:_endfield<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls animal_ears arcane_(arknights) baesong bird_ears border_brawney_girl browney_irchen_qianyu_(arknights) commentary_درخواست اژدها_دختر اژدها_شاخ دوتایی شرقی_اژدهای_شاخ_چشم_تماس صورت_مارک بی قراری پیشانی_مارک شیب_موهای خاکستری_موهای_پره های نیمه_بالا_بافته_سر_بال_قلب بلند شاخ_بالا_شاخ_کره ای_دقیقه_انگشت_انگشتر_دیدتر_نگاهی به سایرینچندرنگ_موهای چندگانه_دختران_خارج_مرز parted_bangs پیراهن پرتره دم اسبی دم_سفید_سفید_پیراهن_سفید بال یوری<br/> <br> <ahref=\"https://safebooru.org/images/4453/9950e5ad2d827507759c64fd92069aa8ff5c1ce1.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_47.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/beeeeesong_good/status/2136114882009587774",
+          "image": "https://safebooru.org/samples/4453/sample_92f78e3920e4b0a652a2cd9bc1eb913df558ac09.jpg",
+          "description": "<b>حق چاپ:</b> gundam gundam_suisei_no_majo<br/> <br/><b>شخصیت(ها):</b> نمی توان حدس زد<br/> <br/><b>برچسب ها:</b> 2girls :d ahoge asticassia_school_uniform baesong black_hairbands greenkeyesموی_خاکستری_بین_چشم_بند_موی_قلب_دست_قلب_دست_دو نفره بلند ژاکت کره ای_نظرات کره ای_متن_موهای بلند_در_بیننده_پایین_دم اسبی_سینه_متوسط_سینه miorine_rembran چندتایی_دخترانه دم اسبی قرمز_موی مدرسه_خواهش یکنواخت شانه_تخته_بالا_لبخند ضخیم_بالایوری ژاکت سفید_موی_بالا_تنها_سفید<br/> <br> <a href=\"https://safebooru.org/images/4453/92f78e3920e4b0a652a2cd9bc1eb913df558ac09.jpg\">اندازه اصلی</br>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_48.mp3"
+        },
+        {
+          "title": "",
+          "link": "https://x.com/grotesqqque/status/2137488744588489183",
+          "image": "https://safebooru.org/samples/4453/sample_a4b3ac307fa2a941e543cee1101f282376f55b39.jpg",
+          "description": "<b>حق نسخه‌برداری:</b> نمی‌توان حدس زد<br/> <br/><b>شخصیت(ها):</b> نمی‌توان حدس زد<br/> <br/><b>برچسب‌ها:</b> 2girls absurdres arm_rest ayame_(grotesqqque) black_capelet black_dress_black_dress_black_dressکامنت کپی رایت_اسم_تقاطع_بازوهای متقاطع لباس دوتایی گل گل_بند موی بنددار_لباس پُردار_آستین_فرل_بدن_گوت_یورو_نه_نفرت_گوت_مد gothic_lolita گروتسقکه بند موی_دست_روی_دیگری_پشت_سر بلند_لباس بلند_لباس بلندLook_at_viewer دراز می کشد liing_on_lap lying_on_person multiple_girls nike_(ghost_yoru_no_hate) nishigori_atsushi nocturn:_en_cette_nuit_grotesque official_art on_stoach polka_dot polka_dot_dress side red_eyeshref=\"https://safebooru.org/images/4453/a4b3ac307fa2a941e543cee1101f282376f55b39.jpg\">اندازه اصلی</a>",
+          "tts": "https://raw.githubusercontent.com/loserbadbakht-wq/shs/refs/heads/main/json/tts/untitled_49.mp3"
+        }
+      ]
+    }
+  },
+  "_translated_at": "2026-12-29T06:04:02Z"
 }
